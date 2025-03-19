@@ -1,4 +1,3 @@
-# Project Overview
 The German Cashback Automator project tackles the challenges associated with manually completing time-sensitive cashback promotions. By automating form filling and submission, the system enables users to claim their cashback rewards promptly—without the risk of missing out due to human error or delays. The design is modular and scalable, allowing support for multiple cashback websites through subclassing and configurable user data.
 
 ## Problem Statement
